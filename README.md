@@ -13,7 +13,7 @@
 
 <br><br>
 
-<a href="https://portfolio-eight-woad-2tcqinidtq.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff6b2b?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://akshay-planet.vercel.app/"><img src="https://raw.githubusercontent.com/akshayjadhav237237-cmd/Portfolio_/main/public/favicon.svg" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/akshay-jadhav-9121471b9"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=ff6b2b" alt="LinkedIn"></a>
 <a href="https://x.com/_AkshayJadhav_"><img src="https://img.shields.io/badge/X-161b22?style=for-the-badge&logo=x&logoColor=ff6b2b" alt="X (Twitter)"></a>
 <a href="https://leetcode.com/u/Akshay237237/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=ff6b2b" alt="LeetCode"></a>
