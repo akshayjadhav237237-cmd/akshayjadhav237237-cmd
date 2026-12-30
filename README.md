@@ -25,9 +25,9 @@
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/h-about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/h-about-light.svg"><img src="./assets/h-about-dark.svg" width="100%" alt="About"></picture></h3>
 
-I'm a second-year Computer Science Engineering student at **Pimpri Chinchwad University, Pune**, and I run on one belief: **learn by leading, build by doing.** My days are split between shipping software and building technical communities.
+I'm a second-year Computer Science Engineering student at **Pimpri Chinchwad University, Pune**. I split my time between **writing software and running tech communities**. Lately I’ve been working on AI agents and civic tech for India.
 
-I thrive on high-stakes problem solving. My team **HACK-2-WIN** finished **4th globally** at the ICPC RSU Intercontinental Invitational 2026, and across 10+ hackathons I've placed **Top 10** at ENNOVATE'X and at the OpenAI DevDay Exchange Metro Hackathon. I contribute to **NASA's AI/ML Analysis Working Group** and completed a research winter school at **IISc Bengaluru**. Lately I'm building agentic AI systems and civic tech for India.
+My team **HACK-2-WIN** finished **4th globally** at the ICPC RSU Intercontinental Invitational 2026. I’ve taken part in 10+ hackathons, with **Top 10** finishes at ENNOVATE'X and the OpenAI DevDay Exchange Metro Hackathon. I also contribute to **NASA's AI/ML Analysis Working Group** and attended a research winter school at **IISc Bengaluru**.
 
 ```ts
 const akshay = {
